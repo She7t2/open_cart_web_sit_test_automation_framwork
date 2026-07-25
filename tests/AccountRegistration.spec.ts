@@ -17,7 +17,7 @@ import { HomePage } from "../pages/HomePage"
 
 import { registerationPage } from "../pages/registerationPage"
 
-import { rondmData } from "../utils/rondomeData"
+import { rondmData } from "../utils/randomData"
 
 import { TestConfig } from "../test.config"
 
