@@ -117,7 +117,7 @@ async function addProductTocart(page: Page) {
 
     const prodcutPag = await SeacrhResult.selectProduct(ProductName)
 
-    // ✨ تم إصلاح وإضافة الـ await هنا لحماية الخطوات من الفشل السريع
+   
     if (prodcutPag) {
         await prodcutPag.setQuantity(config.productQuantity) 
         await prodcutPag.addToCart()
@@ -136,5 +136,5 @@ async function verifyShoppingCart(page: Page) {
 
     const shppingCart = new ShoppingCartPage(page) 
     await page.waitForLoadState('networkidle'); 
-    // expect(await shppingCart.getTotalPrice()).toBe(config.totalPrice);
+    expect(await shppingCart.getTotalPrice()).toBe(config.totalPrice);
 }

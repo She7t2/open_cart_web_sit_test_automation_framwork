@@ -9,7 +9,7 @@ retries:1,
 workers: 1,
 reporter: [
 ['html'],
-['allure-playwright'],
+// ['allure-playwright'],
 ['dot'],
 ['list']
 ],
