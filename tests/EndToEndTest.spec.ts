@@ -12,7 +12,7 @@
  * * */
 
 import { test, expect, Page } from "@playwright/test"
-import { rondmData } from "../utils/rondomeData"
+import { rondmData } from "../utils/randomData.js"
 import { TestConfig } from "../test.config"
 
 import { HomePage } from "../pages/HomePage"
@@ -81,7 +81,6 @@ async function preformLogout(page: Page) {
     await myAccountPage.clickLogout()
     await logout.clickContiue();
     
-    // ننتظر حتى تستقر الشبكة وتظهر الصفحة الرئيسية تماماً
     await page.waitForLoadState('networkidle');
 }
 
